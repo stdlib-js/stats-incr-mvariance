@@ -4,7 +4,7 @@
 
 <section class="release" id="unreleased">
 
-## Unreleased (2026-11-06)
+## Unreleased (2026-12-17)
 
 <section class="commits">
 
@@ -12,6 +12,7 @@
 
 <details>
 
+-   [`a1eca36`](https://github.com/stdlib-js/stdlib/commit/a1eca36eb3093945fa9effd483177707a7cdbece) - **chore:** clean-up [(#17439)](https://github.com/stdlib-js/stdlib/pull/17439) _(by Philipp Burckhardt)_
 -   [`e17a0b7`](https://github.com/stdlib-js/stdlib/commit/e17a0b7247065bcfed623f1843bdc5ffefa55f12) - **test:** migrate `stats/incr/mvariance` to ULP-based assertions [(#15526)](https://github.com/stdlib-js/stdlib/pull/15526) _(by Athan Reines)_
 -   [`8da0d15`](https://github.com/stdlib-js/stdlib/commit/8da0d154e408d6cd6b3381341173e8c41eac7e59) - **chore:** clean-up [(#15455)](https://github.com/stdlib-js/stdlib/pull/15455) _(by Philipp Burckhardt)_
 -   [`f59b324`](https://github.com/stdlib-js/stdlib/commit/f59b324c3c652580e17c4c4baae8168faab8af8c) - **docs:** fix typos and copy-paste errors in `stats` TypeScript declarations [(#12482)](https://github.com/stdlib-js/stdlib/pull/12482) _(by Philipp Burckhardt, Athan Reines)_
